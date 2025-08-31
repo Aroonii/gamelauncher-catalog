@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "title": "Tetris",
+    "image": "https://picsum.photos/200/200?random=1",
+    "url": "https://htmltetris.cz/",
+    "preferredOrientation": "portrait",
+    "category": "puzzle",
+    "description": "Classic block-stacking puzzle game that never gets old"
+  },
+  {
+    "id": "2",
+    "title": "HexGL Racing",
+    "image": "https://picsum.photos/200/200?random=2",
+    "url": "https://hexgl.bkcore.com/",
+    "preferredOrientation": "landscape",
+    "category": "racing",
+    "description": "Futuristic high-speed racing through neon-lit tracks"
+  },
+  {
+    "id": "3",
+    "title": "2048",
+    "image": "https://picsum.photos/200/200?random=3",
+    "url": "https://play2048.co/",
+    "preferredOrientation": "portrait",
+    "category": "puzzle",
+    "description": "Combine numbered tiles to reach the magic 2048"
+  },
+  {
+    "id": "4",
+    "title": "Pac-Man",
+    "image": "https://picsum.photos/200/200?random=4",
+    "url": "https://pacman.platzh1rsch.ch/",
+    "preferredOrientation": "landscape",
+    "category": "arcade",
+    "description": "Eat dots, avoid ghosts, and collect power-ups"
+  },
+  {
+    "id": "5",
+    "title": "Snake Game",
+    "image": "https://picsum.photos/200/200?random=5",
+    "url": "https://playsnake.org/",
+    "preferredOrientation": "landscape",
+    "category": "casual",
+    "description": "Guide your snake to eat food and grow longer"
+  },
+  {
+    "id": "6",
+    "title": "Chess",
+    "image": "https://picsum.photos/200/200?random=6",
+    "url": "https://lichess.org/",
+    "preferredOrientation": "portrait",
+    "category": "strategy",
+    "description": "Classic strategic board game for tactical minds"
+  },
+  {
+    "id": "7",
+    "title": "Solitaire",
+    "image": "https://picsum.photos/200/200?random=7",
+    "url": "https://solitaired.com/",
+    "preferredOrientation": "portrait",
+    "category": "casual",
+    "description": "The timeless card game perfect for relaxing"
+  },
+  {
+    "id": "8",
+    "title": "Broken Game",
+    "image": "https://picsum.photos/200/200?random=8",
+    "url": "https://example.com/nonexistent-game",
+    "preferredOrientation": "landscape",
+    "category": "uncategorized",
+    "description": "Error testing game for development purposes"
+  }
+]
